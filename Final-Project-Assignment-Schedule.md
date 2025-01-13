@@ -15,7 +15,6 @@ Please use these status icons for the status column:
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
 ## Project Backlog
-## Project Backlog
 | Target Milestone | Status        | Owner    | Issue Link       |
 | ---------------- | ------------- | -------- | ---------------- |
 | Sprint 1         | :x:           | Brooks   | [Get Initial STM32MP1 Yocto Environment Setup ](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/1) |
