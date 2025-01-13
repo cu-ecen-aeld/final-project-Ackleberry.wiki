@@ -11,7 +11,7 @@ I plan to leverage the STM32MP135 development kit by ST Micro. The STM32MP1 chip
 They have a wiki, https://wiki.st.com/stm32mpu/wiki/STM32MPU_Distribution_Package, that helps developers get up and running. I have procured the development board myself.
 
 # Open Source Projects Used
-Currently I do not plan to leverage any open source projects.
+[Open ST Linux](https://github.com/STMicroelectronics/meta-st-openstlinux) - OpenSTLinux project by STMicroelectronics based on Yocto and OpenEmbedded framework.
 
 # Previously Discussed Content
 I plan to reference the courses aesdsocket application and related linux drivers. I do not plan to copy these references.
