@@ -29,8 +29,6 @@ Buildroot or Yocto Repository will be hosted at [cu-ecen-aeld/final-project-Ackl
 
 ApplicationX code will be hosted in in a repository at [Ackleberry/ecen-5713-final-project](https://github.com/Ackleberry/ecen-5713-final-project)
 
-We request X additional repositories for application Y and Z.
-
 ## Team project members:
 
 Brooks Anderson
