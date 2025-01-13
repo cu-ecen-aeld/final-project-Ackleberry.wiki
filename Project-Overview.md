@@ -1,8 +1,7 @@
 # Overview
 My employer is interested using the STM32MP1 SoC and the Prolific PL7413 power metering chip in a new product. The goal of this project is to look into the feasibility and features of the prolific PL7413 and then showcase its functionality by writing a driver and controlling it with a server application. A client will be able to connect to the sever and send various commands to control and query measurement data.
 
-
-
+![](https://github.com/cu-ecen-aeld/final-project-Ackleberry/blob/main/final-project.drawio.svg)
 
 # Target Build System
 Yocto
