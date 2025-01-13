@@ -17,8 +17,8 @@ Currently I do not plan to leverage any open source projects.
 I plan to reference the courses aesdsocket application and related linux drivers. I do not plan to copy these references.
 
 # New Content
-. Setting up Linux/Yocto on an STM32MP1 development board.
-. Driver development for hardware not covered in the course.
+1. Setting up Linux/Yocto on an STM32MP1 development board.
+2. Driver development for hardware not covered in the course.
 
 # Shared Material
 I am not currently planning to leverage any other coursework or components from previous semesters.
