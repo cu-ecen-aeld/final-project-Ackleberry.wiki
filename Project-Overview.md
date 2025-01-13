@@ -25,7 +25,7 @@ I am not currently planning to leverage any other coursework or components from 
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at [cu-ecen-aeld/final-project-Ackleberry](https://github.com/cu-ecen-aeld/final-project-Ackleberry)
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
