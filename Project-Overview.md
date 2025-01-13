@@ -34,4 +34,4 @@ ApplicationX code will be hosted in in a repository at [Ackleberry/ecen-5713-fin
 Brooks Anderson
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+https://github.com/cu-ecen-aeld/final-project-Ackleberry/wiki/Final-Project-Assignment-Schedule
