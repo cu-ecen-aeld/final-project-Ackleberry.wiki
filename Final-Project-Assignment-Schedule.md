@@ -12,9 +12,9 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status        | Owner    | Issue Link       |
 | ---------------- | ------------- | -------- | ---------------- |
-| Sprint 1         | :x:           | Brooks   | [Get Initial STM32MP1 Yocto Environment Setup ](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/1) |
-| Sprint 1         | :x:           | Brooks   | [Setup QEMU to help with native development](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/2) |
-| Sprint 1         | :x:           | Brooks   | [Add a final assignment yocto package to the yocto build](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/5) |
+| Sprint 1         | :heavy_check_mark: | Brooks   | [Get Initial STM32MP1 Yocto Environment Setup ](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/1) |
+| Sprint 1         | :red_circle:  | Brooks   | [Setup QEMU to help with native development](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/2) |
+| Sprint 1         | :heavy_check_mark: | Brooks   | [Add a final assignment yocto package to the yocto build](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/5) |
 | Sprint 2         | :x:           | Brooks   | [Be able to communicate with the Prolific PL7413 development board](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/3) |
 | Sprint 2         | :x:           | Brooks   | [Be able to control the relay attached to the PL7413](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/4) |
 | Sprint 2         | :x:           | Brooks   | [Write an PL7413 driver](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/6) |
