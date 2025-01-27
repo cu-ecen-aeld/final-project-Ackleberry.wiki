@@ -18,7 +18,7 @@ Please use these status icons for the status column:
 | Sprint 2         | :heavy_check_mark: | Brooks   | [Be able to communicate with the Prolific PL7413 development board](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/3) |
 | Sprint 2         | :heavy_check_mark: | Brooks   | [Be able to control the relay attached to the PL7413](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/4) |
 | Sprint 2         | :heavy_check_mark: | Brooks   | [Write an PL7413 driver](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/6) |
-| Sprint 2         | :heavy_check_mark: | Brooks   | [Work out bugs in PL7413 driver](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/10) |
+| Sprint 3         | :heavy_check_mark: | Brooks   | [Work out bugs in PL7413 driver](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/10) |
 | Sprint 3         | :x:                | Brooks   | [Write a Server application that allows the client to control the PL7413 hardware](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/7) |
 | Sprint 3         | :x:                | Brooks   | [Update the server application and driver to utilize more of the PL7413](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/8) |
 | Sprint 3         | :red_circle:       | Brooks   | [Setup QEMU to help with native development](https://github.com/Ackleberry/final-project-assignment-stm32mp1/issues/2) |
