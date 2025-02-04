@@ -18,8 +18,8 @@ My most difficult challenge when implementing this project were:
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* How Yocto works and how to create my own custom image.
+* How to keep my computer and hardware safe while working with AC.
+* How to spy on PL7413 communications when its connected to its proprietary windows only test application.
 
 
