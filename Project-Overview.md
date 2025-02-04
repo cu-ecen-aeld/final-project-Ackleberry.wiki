@@ -21,7 +21,7 @@ I plan to reference the courses aesdsocket application and related linux drivers
 2. Driver development for hardware not covered in the course.
 
 # Shared Material
-I referenced my previous assignments server implementation: https://github.com/cu-ecen-aeld/assignments-3-and-later-Ackleberry
+I am not currently planning to leverage any other coursework or components from previous semesters.
 
 # Source Code Organization
 
